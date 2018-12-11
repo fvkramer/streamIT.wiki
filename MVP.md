@@ -1,6 +1,6 @@
-# **1. Hosting On Heroku (10/11/2018) 
+# 1. Hosting On Heroku (10/11/2018) 
 
-# **2. New Account Creation, Login, and Guest/Demo Login (2 days)
+# 2. New Account Creation, Login, and Guest/Demo Login (2 days)
     -   Log In
     -   Log Out
     -   Search videos
