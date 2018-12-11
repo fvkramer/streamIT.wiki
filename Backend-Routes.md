@@ -32,18 +32,18 @@
 
 ## **likes**
 
-* POST /api/videos/:id/likes - like a video
-* DELETE /api/videos/:id/likes - unlike a video
+* POST /api/likes- like a video
+* DELETE /api/likes - unlike a video
 
 ## **comments**
 
-* POST /api/videos/:id/comments - comment on a video
-* DELETE /api/videos/:id/comments - remove comment on a video
+* POST /api/comments - comment on a video
+* DELETE /api/comments - remove comment on a video
 
 ## **subscriptions**
 
-* POST /api/channels/:id/subscriptions - subscribe to a channel
-* DELETE /api/channels/:id/subscriptions - unsubscribe from a channel
+* POST /api/subscriptions - subscribe to a channel
+* DELETE /api/subscriptions - unsubscribe from a channel
 
 
 
