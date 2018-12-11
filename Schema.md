@@ -10,6 +10,8 @@
 |session_token| string  | not null, indexed, unique  |
 |notifications| string  |   |
 |messages| text  |   |
+|description| text  |   |
+|category| string |   |
 |channel_id| integer  | foreign_key  |
 |created_at | datetime  | not null  |
 |updated_at | datetime  | not null  |
@@ -75,31 +77,6 @@
 - user_id references user
 - video_id references video
 ***
-
-
-# `channels`
-
-|  Column Name 	|   Data Type	|  Details 	|
-|---	        |---	    |---	|
-|   id	        |  integer	|   not null, primary key	|
-|   title	    |  string	|   not null 	|
-|   description	|  text	|   not null 	|
-|   category	|  string	|   not null 	|
-|   video_id	|  integer	|   not null, foreign_key	|
-| subscriber_id |  integer	|   not null, foreign_key	|
-|   created_at	|  datetime |   not null	|
-|   updated_at	|  datetime	|   not null	|
-
-- viewer_id is user_id
-- index on [ :id, :video_id ] unique: true
-- index on title, unique: true
-- index on subscriber_id
-
-- video_id references video
-- subscriber_id references user
-
-***
-
 
 # `comments`
 
