@@ -1,3 +1,5 @@
+This Youtube clone will be a platform for video sharing/hosting. Users can upload videos, subscribe, and follow other channels. Users can also comment on videos, like videos and others' comments, and create favorite playlists.
+
 # 1. Hosting On Heroku (10/11/2018) 
 
 # 2. New Account Creation, Login, and Guest/Demo Login (2 days)
@@ -8,10 +10,10 @@
     -   Create playlists/notifications
 
 # **3. Video (2 days)**
-    - Video hosting
-    - Video upload
+    - Users can CREATE new videos, GET videos
+    - Users can Update existing posts and Delete posts from their channels
     - Video categories
-    - Async video loading when swipped to bototm of page
+    - Async video loading when swiping to bottom of page
 
 # **4. Comments (1 day)**
     - videos have comments
