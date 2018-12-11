@@ -12,7 +12,6 @@
 |messages| text  |   |
 |description| text  |   |
 |category| string |   |
-|channel_id| integer  | foreign_key  |
 |created_at | datetime  | not null  |
 |updated_at | datetime  | not null  |
 
