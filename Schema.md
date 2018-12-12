@@ -32,7 +32,6 @@
 |   title	    |  string 	|   not null, indexed, unique |
 |  description 	|  text 	|   not null 	|
 |  length 	    |  integer 	|   not null 	|
-|  video key 	|  string 	|   not null	|
 |   category	|  string 	|   not null 	|
 |   channel_id	|  integer 	|   not null, foreign_key	|
 |   created_at	|  datetime |   not null	|
